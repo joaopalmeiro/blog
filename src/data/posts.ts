@@ -25,4 +25,10 @@ export const posts: Post[] = [
     description: "A command to quickly delete all data.",
     createdAt: "2026-09-22",
   },
+  {
+    id: "most-anticipated-games-2027",
+    title: "Most anticipated games of 2027",
+    description: "Top 10 most anticipated games and some honourable mentions.",
+    createdAt: "2026-12-25",
+  },
 ];
