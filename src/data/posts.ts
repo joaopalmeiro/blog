@@ -28,7 +28,7 @@ export const posts: Post[] = [
   {
     id: "most-anticipated-games-2027",
     title: "Most anticipated games of 2027",
-    description: "Top 10 most anticipated games and some honourable mentions.",
+    description: "Top 10 most anticipated games and some honorable mentions.",
     createdAt: "2026-12-25",
   },
 ];
