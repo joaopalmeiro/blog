@@ -31,4 +31,10 @@ export const posts: Post[] = [
     description: "Top 10 most anticipated games and some honorable mentions.",
     createdAt: "2026-12-25",
   },
+  {
+    id: "top-10-games-played-2026",
+    title: "Top 10 games played in 2026",
+    description: "The 10 games I enjoyed playing the most in 2026.",
+    createdAt: "2027-01-01",
+  },
 ];
